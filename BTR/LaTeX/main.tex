@@ -1,0 +1,131 @@
+\documentclass[12pt,a4paper]{article}
+
+% --- Packages ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage[numbers]{natbib}
+\usepackage{caption}
+
+% --- Spacing ---
+\onehalfspacing
+
+% --- Section formatting ---
+\titleformat{\section}{\large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{1em}{}
+
+% --- Document ---
+\begin{document}
+
+% =========================
+%        TITLE PAGE
+% =========================
+\begin{titlepage}
+
+    % --- Top logo (UM) ---
+    \begin{flushleft}
+    \centering
+        \includegraphics[width=12cm]{figures/UM-logo.jpg}
+    \end{flushleft}
+        
+    \vspace{2cm}
+
+    \begin{center}
+        % --- Title ---
+        {\LARGE \textbf{Title of the Bachelor Thesis}}\\[0.5cm]
+        {\large Subtitle or description (optional)}
+
+        \vspace{2cm}
+
+        % --- Author ---
+        {\large \textbf{Author:}}\\
+        Your Name (Student ID)
+
+        \vspace{0.5cm}
+
+        % --- Supervisor ---
+        {\large \textbf{Supervisor:}}\\
+        Dr.~Supervisor Name
+
+        \vspace{0.5cm}
+
+        % --- Program ---
+        {\large \textbf{Programme:}}\\
+        Bachelor Programme Name\\
+        Maastricht University
+
+        \vspace{2cm}
+
+        % --- Date ---
+        {\large \textbf{Date:}}\\
+        \today
+
+    \end{center}
+
+    \vfill
+
+    % --- Bottom logo (MSP) ---
+    \begin{center}
+        \includegraphics[width=3cm]{figures/MSP-logo.jpg}
+    \end{center}
+
+\end{titlepage}
+
+\newpage
+
+% =========================
+%        ABSTRACT
+% =========================
+\section*{Abstract}
+Provide a concise summary of the research question, methods, results, and conclusions.
+
+\newpage
+
+% --- Table of Contents ---
+\tableofcontents
+\newpage
+% =========================
+%        CONTENT
+% =========================
+
+\section{Introduction}
+Introduce the topic, define the scientific question, and place it in context.
+
+\section{Data Sample}
+Describe the dataset used in the analysis.
+
+The dataset~\cite{nuforc_dataset}...
+
+\section{Methodology}
+Explain the methods, models, or analysis techniques used.
+
+\section{Results}
+Present your findings, including figures and tables.
+
+\section{Discussion}
+Interpret the results and discuss their implications.
+
+\section{Conclusion}
+Summarize the main findings and possible future work.
+
+\newpage
+
+% =========================
+%        REFERENCES
+% =========================
+\bibliographystyle{unsrt}
+\begin{thebibliography}{9}
+
+\bibitem{nuforc_dataset}
+National UFO Reporting Center. 
+\textit{UFO Sightings Dataset}. 
+Available at: \href{https://www.kaggle.com/datasets/NUFORC/ufo-sightings}{https://www.kaggle.com/datasets/NUFORC/ufo-sightings}.
+
+\end{thebibliography}
+
+\end{document}
